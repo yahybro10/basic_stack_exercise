@@ -1,1 +1,10 @@
-# basic_stack_exercise
+الواجهة الرئيسية (Home Screen):
+تمثل نقطة الانطلاق داخل التطبيق، حيث توفر خيارات تنقل واضحة مثل الانتقال إلى شاشة التفاصيل أو عرض المنتجات، مع تصميم بسيط وتجربة استخدام سهلة.
+واجهة التفاصيل (Details Screen):
+تعرض معلومات مختصرة داخل بطاقة (Card) بتصميم أنيق، مع إمكانية الرجوع بسهولة إلى الشاشة السابقة.
+واجهة قائمة المنتجات (Products Screen):
+تعرض قائمة من المنتجات بشكل منظم باستخدام ListView، مع تصميم تفاعلي يسمح بالتنقل بين العناصر، حيث يمكن للمستخدم اختيار أي منتج للانتقال إلى تفاصيله
+واجهة تفاصيل المنتج تعرض تفاصيل لمنتج.
+<img width="1600" height="863" alt="IMG-20260422-WA0006" src="https://github.com/user-attachments/assets/5f2ef0c8-d815-481a-b30b-d3368390f217" />
+<img width="1600" height="865" alt="IMG-20260422-WA0005" src="https://github.com/user-attachments/assets/5c6df79f-d05f-45a5-b02f-4176ab093285" />
+<img width="1600" height="870" alt="IMG-20260422-WA0007" src="https://github.com/user-attachments/assets/84ab9c39-2894-4299-a01e-51c65e7a5904" />
